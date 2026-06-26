@@ -1,0 +1,247 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "95d4727c-b0a5-11ef-ac92-47b7eb634059",
+  "appTemplate": {
+    "urlFragmentDefinitions": [
+      {
+        "ordered": [
+          {
+            "name": ""
+          },
+          {
+            "value": ""
+          }
+        ]
+      }
+    ],
+    "experimentalFeatures": {
+      "object": {
+        "sourceControlTemplateDehydration": false
+      }
+    },
+    "preloadedAppJavaScript": "async function getImgResolution(url) {\n  return new Promise((resolve, reject) => {\n    const img = new Image();\n    img.src = url;\n    img.onload = () => resolve({ width: img.width, height: img.height });\n    img.onerror = reject;\n  });\n}\n\nfunction formatBytes(bytes, decimals = 2) {\n  if (bytes == null || bytes === 0) return \"0 Bytes\";\n  const sizes = [\"Bytes\", \"KB\", \"MB\", \"GB\", \"TB\"];\n  const i = Math.floor(Math.log(bytes) / Math.log(1024));\n  return parseFloat((bytes / Math.pow(1024, i)).toFixed(decimals)) + \" \" + sizes[i];\n}\n\n\nfunction getBase64ImageSize(base64String) {\n  // Remove the data URL prefix (e.g., \"data:image/png;base64,\")\n  const base64WithoutPrefix = base64String.split(',')[1];\n\n  // Decode the Base64 string\n  const decodedString = atob(base64WithoutPrefix);\n\n  // The length of the decoded string represents the file size in bytes\n  return decodedString.length;\n}\n",
+    "pageCodeFolders": {
+      "object": {
+        "drafts_delete": {
+          "array": []
+        },
+        "query_draft_delete": {
+          "array": []
+        },
+        "draft_to_del": {
+          "array": []
+        },
+        "products": {
+          "array": []
+        },
+        "srcProducts": {
+          "array": []
+        },
+        "prodycts": {
+          "array": []
+        },
+        "qry_": {
+          "array": []
+        },
+        "table_products": {
+          "array": []
+        },
+        "category": {
+          "array": []
+        },
+        "product_id": {
+          "array": []
+        },
+        "trgtProducts": {
+          "array": []
+        },
+        "process_source_products": {
+          "array": []
+        },
+        "process_src_products": {
+          "array": []
+        },
+        "products_to_columns": {
+          "array": []
+        },
+        "update_query": {
+          "array": []
+        },
+        "update_expression": {
+          "array": []
+        },
+        "update_atribute_names": {
+          "array": []
+        },
+        "update_attribute_values": {
+          "array": []
+        },
+        "submit_product": {
+          "array": []
+        },
+        "query_product_update": {
+          "array": []
+        },
+        "update_attribute_names": {
+          "array": []
+        },
+        "modalPropertyEdit": {
+          "array": []
+        },
+        "editProperty": {
+          "array": []
+        },
+        "txtNewValue": {
+          "array": []
+        },
+        "modalAddSite": {
+          "array": []
+        },
+        "urlValue": {
+          "array": []
+        },
+        "query_cancel": {
+          "array": []
+        },
+        "query_products": {
+          "array": []
+        },
+        "query_products_get": {
+          "array": []
+        },
+        "query_product_cancel": {
+          "array": []
+        },
+        "modalImages": {
+          "array": []
+        },
+        "listViewProducts": {
+          "array": []
+        },
+        "imageGrid": {
+          "array": []
+        },
+        "mainImage": {
+          "array": []
+        },
+        "query_add_site": {
+          "array": []
+        },
+        "newSite": {
+          "array": []
+        },
+        "buttonAdd": {
+          "array": []
+        },
+        "site_add": {
+          "array": []
+        },
+        "newProduct": {
+          "array": []
+        },
+        "currentProduct": {
+          "array": []
+        },
+        "query_status_update": {
+          "array": []
+        },
+        "product_status_update": {
+          "array": []
+        },
+        "product_status_appove": {
+          "array": []
+        },
+        "product_appove": {
+          "array": []
+        },
+        "product_reject": {
+          "array": []
+        },
+        "transformerStatusColor": {
+          "array": []
+        },
+        "query_attributes": {
+          "array": []
+        },
+        "attributes": {
+          "array": []
+        },
+        "transformerImageRes": {
+          "array": []
+        },
+        "fetchImageResolution": {
+          "array": []
+        },
+        "listViewAltImages": {
+          "array": []
+        },
+        "textCurrentSK": {
+          "array": []
+        },
+        "modalImageTitle": {
+          "array": []
+        },
+        "txtNewTitle": {
+          "array": []
+        },
+        "imageTitleIndex": {
+          "array": []
+        },
+        "modalImageSelector": {
+          "array": []
+        },
+        "modalSuppress": {
+          "array": []
+        },
+        "query_suppress": {
+          "array": []
+        },
+        "radioGroupSites": {
+          "array": []
+        },
+        "updateImageDescription": {
+          "array": []
+        },
+        "bytesToText": {
+          "array": []
+        }
+      }
+    },
+    "customComponentCollections": {
+      "array": [
+        {
+          "object": {
+            "collectionName": "ImageCropperProductionNew",
+            "collectionRevisionUuid": "3e7209d5-8a78-4ee9-9326-69a8f2aedfaf",
+            "collectionUuid": "18dffb0b-c927-4cc4-b73b-ab92fa4dfa61"
+          }
+        }
+      ]
+    },
+    "notificationsSettings": {
+      "object": {
+        "globalQueryShowFailureToast": true,
+        "globalQueryShowSuccessToast": false,
+        "globalQueryToastDuration": 4.5
+      }
+    },
+    "pageLoadValueOverrides": [
+      {
+        "ordered": [
+          {
+            "name": "product_id.value"
+          },
+          {
+            "value": "{{ urlparams.product_id }}"
+          }
+        ]
+      }
+    ],
+    "isFetching": true,
+    "appThemeName": "Custom app theme",
+    "version": "3.334.0",
+    "responsiveLayoutDisabled": true,
+    "loadingIndicatorsDisabled": true
+  }
+}

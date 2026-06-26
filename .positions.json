@@ -1,0 +1,873 @@
+{
+  "breadcrumbs1": {
+    "row": 0.4,
+    "height": 0.6,
+    "width": 6
+  },
+  "button1": {
+    "rowGroup": "footer",
+    "subcontainer": "modalPropertyEdit",
+    "col": 6,
+    "height": 1
+  },
+  "button10": {
+    "rowGroup": "footer",
+    "subcontainer": "modalSuppress",
+    "col": 6,
+    "height": 1
+  },
+  "button11": {
+    "rowGroup": "footer",
+    "subcontainer": "modalAIPrompt",
+    "col": 6,
+    "height": 1,
+    "width": 2
+  },
+  "button12": {
+    "container": "tabbedContainer1",
+    "subcontainer": "25add",
+    "row": 1,
+    "col": 1,
+    "height": 0.8,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "button13": {
+    "container": "tabbedContainer1",
+    "subcontainer": "f2324",
+    "row": 1,
+    "col": 1,
+    "height": 0.8,
+    "stackPosition": {
+      "object": {
+        "ordinal": 5,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "button14": {
+    "container": "tabbedContainer1",
+    "subcontainer": "f2324",
+    "row": 1,
+    "height": 0.8,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": 4,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "button15": {
+    "container": "tabbedContainer1",
+    "subcontainer": "25add",
+    "row": 1,
+    "height": 0.8,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "button16": {
+    "container": "tabbedContainer1",
+    "subcontainer": "f2324",
+    "row": 1,
+    "col": 10,
+    "height": 0.8,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "button17": {
+    "container": "tabbedContainer1",
+    "subcontainer": "25add",
+    "row": 1,
+    "col": 10,
+    "height": 0.8,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "button18": {
+    "rowGroup": "footer",
+    "subcontainer": "modalImageEdit",
+    "col": 5,
+    "height": 1,
+    "width": 1
+  },
+  "button19": {
+    "rowGroup": "footer",
+    "subcontainer": "modalImageEdit",
+    "col": 6,
+    "height": 1,
+    "width": 1
+  },
+  "button2": {
+    "rowGroup": "footer",
+    "subcontainer": "modalPropertyEdit",
+    "col": 3,
+    "height": 1
+  },
+  "button3": {
+    "rowGroup": "footer",
+    "subcontainer": "modalAddSite",
+    "col": 6,
+    "height": 1
+  },
+  "button5": {
+    "rowGroup": "footer",
+    "subcontainer": "modalImages",
+    "col": 5,
+    "height": 1,
+    "width": 2
+  },
+  "button7": {
+    "rowGroup": "footer",
+    "subcontainer": "modalImageTitle",
+    "col": 3,
+    "height": 1
+  },
+  "button8": {
+    "rowGroup": "footer",
+    "subcontainer": "modalImageTitle",
+    "col": 6,
+    "height": 1
+  },
+  "button9": {
+    "rowGroup": "footer",
+    "subcontainer": "modalImageSelector",
+    "col": 5,
+    "height": 1,
+    "width": 2
+  },
+  "buttonAdd": {
+    "rowGroup": "footer",
+    "subcontainer": "modalAddSite",
+    "col": 3,
+    "height": 1
+  },
+  "buttonAdd2": {
+    "rowGroup": "footer",
+    "subcontainer": "modalSuppress",
+    "col": 3,
+    "height": 1
+  },
+  "buttonAdd3": {
+    "rowGroup": "footer",
+    "subcontainer": "modalAIPrompt",
+    "col": 4,
+    "height": 1,
+    "width": 2
+  },
+  "buttonGroup1": {
+    "row": 4.2,
+    "col": 3,
+    "height": 1,
+    "width": 9
+  },
+  "container1": {
+    "row": 5.6,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "container13": {
+    "container": "listViewAltImages",
+    "height": 5.8,
+    "width": 12
+  },
+  "container4": {
+    "container": "listView3",
+    "height": 1.2,
+    "width": 11,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "container6": {
+    "row": 6.6,
+    "height": 1.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "container8": {
+    "container": "listViewProducts2",
+    "height": 1,
+    "width": 11,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "container9": {
+    "subcontainer": "modalImageSelector",
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerTitle1": {
+    "container": "container1",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle13": {
+    "container": "container13",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle2": {
+    "container": "container4",
+    "rowGroup": "header",
+    "col": 2,
+    "height": 0.6,
+    "width": 10
+  },
+  "containerTitle6": {
+    "container": "container6",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle8": {
+    "container": "container8",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle9": {
+    "type": "stack",
+    "container": "container9",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 1453,
+        "height": 24
+      }
+    }
+  },
+  "dimentions": {
+    "type": "stack",
+    "container": "container8",
+    "subcontainer": "fffac",
+    "row": 1.2,
+    "height": 0.6,
+    "width": 11,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fill",
+        "width": 275,
+        "height": 24
+      }
+    }
+  },
+  "dimentionsList": {
+    "type": "stack",
+    "container": "container13",
+    "subcontainer": "6999e",
+    "row": 3.4,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 154,
+        "height": 24
+      }
+    }
+  },
+  "divider1": {
+    "subcontainer": "modalImages",
+    "row": 0.6,
+    "height": 0.2,
+    "width": 12
+  },
+  "divider2": {
+    "rowGroup": "header",
+    "subcontainer": "modalImageEdit",
+    "row": 1,
+    "height": 0.2,
+    "width": 12
+  },
+  "icon4": {
+    "container": "container4",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 2
+  },
+  "iconText1": {
+    "container": "listViewProducts",
+    "height": 0.6,
+    "width": 11
+  },
+  "image2": {
+    "type": "stack",
+    "container": "container13",
+    "subcontainer": "6999e",
+    "height": 3.4,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0.5,
+        "widthType": "fill",
+        "width": 300,
+        "height": 24
+      }
+    }
+  },
+  "imageCropper": {
+    "subcontainer": "modalImageEdit",
+    "row": 0,
+    "height": 15.8,
+    "width": 12
+  },
+  "imageGrid": {
+    "container": "listViewProducts",
+    "row": 3.6,
+    "height": 0.4,
+    "width": 11
+  },
+  "link1": {
+    "row": 9.2,
+    "height": 0.6,
+    "width": 2
+  },
+  "link2": {
+    "row": 3.2,
+    "col": 11,
+    "height": 0.6,
+    "width": 1
+  },
+  "link3": {
+    "row": 3.2,
+    "col": 10,
+    "height": 0.6,
+    "width": 1
+  },
+  "link6": {
+    "type": "stack",
+    "container": "container8",
+    "subcontainer": "fffac",
+    "row": 3.4,
+    "height": 0.6,
+    "width": 11,
+    "stackPosition": {
+      "object": {
+        "ordinal": 4,
+        "widthType": "fill",
+        "width": 275,
+        "height": 24
+      }
+    }
+  },
+  "link7": {
+    "type": "stack",
+    "container": "container13",
+    "subcontainer": "6999e",
+    "row": 4.6,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 4,
+        "widthType": "fill",
+        "width": 154,
+        "height": 24
+      }
+    }
+  },
+  "link8": {
+    "type": "stack",
+    "container": "container13",
+    "subcontainer": "6999e",
+    "row": 5.8,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 5,
+        "widthType": "fill",
+        "width": 154,
+        "height": 24
+      }
+    }
+  },
+  "link9": {
+    "rowGroup": "footer",
+    "subcontainer": "modalImageEdit",
+    "row": 0.2,
+    "height": 0.6,
+    "width": 2
+  },
+  "listView3": {
+    "type": "stack",
+    "container": "container9",
+    "subcontainer": "c0ffe",
+    "row": 7.4,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 1351,
+        "height": 40
+      }
+    }
+  },
+  "listViewAltImages": {
+    "type": "stack",
+    "container": "container8",
+    "subcontainer": "fffac",
+    "row": 2.4,
+    "height": 1,
+    "width": 11,
+    "stackPosition": {
+      "object": {
+        "ordinal": 5,
+        "widthType": "fill",
+        "width": 275,
+        "height": 2848
+      }
+    }
+  },
+  "listViewProducts": {
+    "subcontainer": "modalImages",
+    "row": 1,
+    "height": 28.2,
+    "width": 12
+  },
+  "listViewProducts2": {
+    "type": "stack",
+    "container": "container9",
+    "subcontainer": "c0ffe",
+    "row": 8.4,
+    "height": 25,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 1351,
+        "height": 583
+      }
+    }
+  },
+  "mainImage": {
+    "container": "listViewProducts",
+    "row": 0.6,
+    "height": 3,
+    "width": 11
+  },
+  "mainImage2": {
+    "type": "stack",
+    "container": "container8",
+    "subcontainer": "fffac",
+    "height": 3,
+    "width": 11,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 275,
+        "height": 112
+      }
+    }
+  },
+  "mainmenu1": {
+    "height": 0.4,
+    "width": 12
+  },
+  "modalCloseButton1": {
+    "rowGroup": "header",
+    "subcontainer": "modalPropertyEdit",
+    "col": 10,
+    "height": 1,
+    "width": 2
+  },
+  "modalCloseButton2": {
+    "rowGroup": "header",
+    "subcontainer": "modalAddSite",
+    "col": 9,
+    "height": 1
+  },
+  "modalCloseButton3": {
+    "rowGroup": "header",
+    "subcontainer": "modalImages",
+    "col": 11,
+    "height": 1,
+    "width": 1
+  },
+  "modalCloseButton4": {
+    "rowGroup": "header",
+    "subcontainer": "modalImageSelector",
+    "col": 9,
+    "height": 1
+  },
+  "modalCloseButton5": {
+    "rowGroup": "header",
+    "subcontainer": "modalImageTitle",
+    "col": 9,
+    "height": 1
+  },
+  "modalCloseButton6": {
+    "rowGroup": "header",
+    "subcontainer": "modalSuppress",
+    "col": 9,
+    "height": 1
+  },
+  "modalCloseButton7": {
+    "rowGroup": "header",
+    "subcontainer": "modalAIPrompt",
+    "col": 9,
+    "height": 1
+  },
+  "modalCloseButton8": {
+    "rowGroup": "header",
+    "subcontainer": "modalImageEdit",
+    "col": 9,
+    "height": 1
+  },
+  "modalTitle1": {
+    "rowGroup": "header",
+    "subcontainer": "modalPropertyEdit",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle2": {
+    "rowGroup": "header",
+    "subcontainer": "modalAddSite",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle3": {
+    "rowGroup": "header",
+    "subcontainer": "modalImages",
+    "height": 0.6,
+    "width": 11
+  },
+  "modalTitle4": {
+    "rowGroup": "header",
+    "subcontainer": "modalImageSelector",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle5": {
+    "rowGroup": "header",
+    "subcontainer": "modalImageTitle",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle6": {
+    "rowGroup": "header",
+    "subcontainer": "modalSuppress",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle7": {
+    "rowGroup": "header",
+    "subcontainer": "modalAIPrompt",
+    "height": 0.6,
+    "width": 9
+  },
+  "modalTitle8": {
+    "rowGroup": "header",
+    "subcontainer": "modalImageEdit",
+    "height": 0.6,
+    "width": 9
+  },
+  "radioGroupSites": {
+    "subcontainer": "modalSuppress",
+    "height": 2.4,
+    "width": 12
+  },
+  "spacer1": {
+    "row": 2.6,
+    "height": 0.4,
+    "width": 12
+  },
+  "spacer10": {
+    "type": "stack",
+    "container": "container13",
+    "subcontainer": "6999e",
+    "row": 6.4,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 6,
+        "widthType": "fill",
+        "width": 154,
+        "height": 8
+      }
+    }
+  },
+  "spacer4": {
+    "row": 5.2,
+    "height": 0.4,
+    "width": 12
+  },
+  "spacer5": {
+    "row": 7.8,
+    "height": 0.4,
+    "width": 12
+  },
+  "spacer6": {
+    "subcontainer": "modalImages",
+    "row": 0.8,
+    "height": 0.2,
+    "width": 2
+  },
+  "spacer9": {
+    "row": 3.8,
+    "height": 0.4,
+    "width": 12
+  },
+  "tabbedContainer1": {
+    "subcontainer": "modalAIPrompt",
+    "row": 0.6,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "table_products": {
+    "row": 8.2,
+    "height": 1,
+    "width": 12
+  },
+  "tabs1": {
+    "container": "tabbedContainer1",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "tags1": {
+    "row": 4.2,
+    "height": 0.8
+  },
+  "text1": {
+    "row": 3,
+    "height": 0.6,
+    "width": 10
+  },
+  "text11": {
+    "container": "container6",
+    "subcontainer": "8d385",
+    "height": 0.6,
+    "width": 12
+  },
+  "text12": {
+    "type": "stack",
+    "container": "container13",
+    "subcontainer": "6999e",
+    "row": 5.2,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fill",
+        "width": 154,
+        "height": 24
+      }
+    }
+  },
+  "text13": {
+    "subcontainer": "modalAIPrompt",
+    "height": 0.6,
+    "width": 12
+  },
+  "text14": {
+    "rowGroup": "header",
+    "subcontainer": "modalImageEdit",
+    "row": 1.2,
+    "height": 0.6,
+    "width": 7
+  },
+  "text15": {
+    "rowGroup": "header",
+    "subcontainer": "modalImageEdit",
+    "row": 1.8,
+    "height": 0.6,
+    "width": 7
+  },
+  "text3": {
+    "container": "container1",
+    "subcontainer": "8d385",
+    "height": 0.6,
+    "width": 12
+  },
+  "text4": {
+    "container": "listViewProducts",
+    "row": 43.2,
+    "height": 0.6,
+    "width": 11
+  },
+  "text5": {
+    "subcontainer": "modalImages",
+    "height": 0.6,
+    "width": 12
+  },
+  "textAIPromptCombine": {
+    "container": "tabbedContainer1",
+    "subcontainer": "25add",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 7,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textAIPromptSite": {
+    "container": "tabbedContainer1",
+    "subcontainer": "f2324",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 6,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textCurrentSK": {
+    "type": "stack",
+    "container": "container8",
+    "subcontainer": "fffac",
+    "row": 0.6,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 167,
+        "height": 24
+      }
+    }
+  },
+  "txtNewTitle": {
+    "subcontainer": "modalImageTitle",
+    "height": 1,
+    "width": 12
+  },
+  "txtNewValue": {
+    "subcontainer": "modalPropertyEdit",
+    "height": 1,
+    "width": 12
+  },
+  "urlValue": {
+    "subcontainer": "modalAddSite",
+    "height": 0.2,
+    "width": 12
+  },
+  "warning": {
+    "type": "stack",
+    "container": "container8",
+    "subcontainer": "fffac",
+    "row": 1.8,
+    "height": 0.6,
+    "width": 11,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fill",
+        "width": 275,
+        "height": 48
+      }
+    }
+  },
+  "warningList": {
+    "type": "stack",
+    "container": "container13",
+    "subcontainer": "6999e",
+    "row": 4,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fill",
+        "width": 154,
+        "height": 24
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+select code, name, maxlength, validationrules from Attributes order by AttributeID asc;
